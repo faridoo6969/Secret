@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  @apply bg-[url('/birthday2.webp')] bg-cover bg-no-repeat min-h-screen w-auto h-auto sm:w-auto sm:h-auto;
+}
